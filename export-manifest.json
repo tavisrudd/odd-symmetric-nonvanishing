@@ -1,0 +1,166 @@
+{
+  "content_sha256": "f266b94158eaf908e615f7158c7bff9c5797aed27a5efc0123e1f23f9eeab874",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 857,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "707281cdeaa191bfd909951ce3b0525cdf28405384f8d82fd590b8eb2cd7cd63",
+      "source_blob": "9ca3e6da23b19371574dad0e996e70da563c10fa"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 313,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3f751a295662bdbf2ada69c9df4643eeb85223381df565c37c01f39f6f6b91f2",
+      "source_blob": "a2f8cf1999ac49c3aaccef5f6728c48da8c75388"
+    },
+    {
+      "bytes": 512,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "c2bdad60ffb047f83c52b1e25e9af69507b073bd7cee0858736cefe4f7b39ba0",
+      "source_blob": null
+    },
+    {
+      "bytes": 3016,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fe6257dd26cb7af7db2c147243002e054c945c37fb0fe5ebc1d98915d8c5437c",
+      "source_blob": "fe8af9a539ba765da6a1c1a70bbb8b9ff1dbea3f"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 639,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "25a78b4760115cae43b7c2d93a613a2857ee80a35b39f68e9a3a15563eb14351",
+      "source_blob": "16431a9bc2d885d057114bc5ff5cf89990d02806"
+    },
+    {
+      "bytes": 162049,
+      "mode": "100644",
+      "path": "odd_symmetric_nonvanishing.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "1beb26b65ea1b39bd3a4a616aab4d0b5d962d66708dc8b49727b4d739a63d8c8",
+      "source_blob": "4eec79c3ab92080f90c29ec4b2f79680e02aa3e6"
+    },
+    {
+      "bytes": 9665,
+      "mode": "100644",
+      "path": "odd_symmetric_nonvanishing.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "c0504ce4a7c8eb5cc4be82302cc0da8a5b57eafbd612e755c16e7388e625405e",
+      "source_blob": "ce6fc1ee688bde4bf1866612e81e5cdc33a54f16"
+    },
+    {
+      "bytes": 3595,
+      "mode": "100644",
+      "path": "refs.bib",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "ded3a4a730edc181da9102484a861f41491255c825fb52ca3af7f6ace61a01a5",
+      "source_blob": "4c879f8676adf3f43d804fbbbc4ee9b0838bddf1"
+    },
+    {
+      "bytes": 4358,
+      "mode": "100644",
+      "path": "sections/correction.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "430ac9aaef24d30437aebb77a5f10ad383dbc419b294628d7f838cfecc5dabd1",
+      "source_blob": "f38e35a21123b72fc6b4097b781f5086fb51d2f3"
+    },
+    {
+      "bytes": 15873,
+      "mode": "100644",
+      "path": "sections/count.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "3299d54a432cfda5c3dd56eb2ce8daf1d477d685d3f7f6f00d257a02ae35dbd4",
+      "source_blob": "1ab342c172915d8d0dcdd44b17d09b2f26b15906"
+    },
+    {
+      "bytes": 7519,
+      "mode": "100644",
+      "path": "sections/local.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "146c44bacca9cab934f40f1b3a33a2e79628d421a67d09ce05f1ff497d22fb94",
+      "source_blob": "214b83c3c48a0c6f6c31c47beac1735e27d13dee"
+    },
+    {
+      "bytes": 9593,
+      "mode": "100644",
+      "path": "sections/period.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "0681d5f586c156da5960fd2a70c2de33a422a6fdaca37a6b251c9c766ffff17d",
+      "source_blob": "fc480d09fecb8bc992034b1fb5c88327ca9d9e24"
+    },
+    {
+      "bytes": 4201,
+      "mode": "100644",
+      "path": "sections/tower.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "16acb7a52f0be5077d91a017e369dbea3483a4941f6acc7f1560fd6713813a12",
+      "source_blob": "7c2fe11bc13020b1089dc9b1455c0c34b1ef7d37"
+    },
+    {
+      "bytes": 1878,
+      "mode": "100644",
+      "path": "verification/check-manuscript.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "5813508381787931734f088589d3b15495e7fd3207a01192d7293c4f6488d113",
+      "source_blob": "bda11f8d073c9fb4ba44d931447e9e7b3567ccb5"
+    }
+  ],
+  "github": "tavisrudd/odd-symmetric-nonvanishing",
+  "main_sources": [
+    "odd_symmetric_nonvanishing.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "odd-symmetric-nonvanishing",
+  "schema_version": 1
+}
