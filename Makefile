@@ -1,5 +1,6 @@
 SOURCE := odd_symmetric_nonvanishing
-SHELL_ENV ?= nix develop "path:$(CURDIR)\#manuscript" -c
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+SHELL_ENV ?= nix develop "path:$(CURDIR)/toolchain\#manuscript" -c
 
 .PHONY: all manuscript check guide check-guide release-check
 all: manuscript
